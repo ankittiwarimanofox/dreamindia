@@ -1,7 +1,8 @@
 "use client";
 import Link from 'next/link';
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, MessageCircle, Phone, X } from 'lucide-react';
+import { SITE } from "@/app/lib/site";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -78,12 +79,10 @@ export default function Navbar() {
               </svg>
             </div>
             <a 
-  href="https://wa.me/919530609262?text=Hello%20Dream%20India%20Travel,%20I'm%20interested%20in%20booking%20a%20tour%20package." 
-  target="_blank" 
-  rel="noopener noreferrer"
-  className="text-xl font-bold text-gray-700 hover:text-[#25D366] transition-colors"
+  href="tel:+919530609262"
+  className="text-xl font-bold text-gray-700 hover:text-[#1D70B7] transition-colors whitespace-nowrap"
 >
-  9530609262
+  95306 09262
 </a>
           </div>
 
@@ -104,7 +103,7 @@ export default function Navbar() {
 
       {/* 3. MOBILE MENU - Slides down on mobile */}
       {isOpen && (
-        <div className="lg:hidden bg-white border-t border-gray-200 shadow-lg animate-in fade-in slide-in-from-top-2 duration-200">
+        <div className="lg:hidden bg-white border-t border-gray-200 shadow-lg max-h-[calc(100dvh-72px)] overflow-y-auto animate-in fade-in slide-in-from-top-2 duration-200">
           <ul className="flex flex-col py-4 px-4 space-y-1 text-[#1D70B7] font-semibold">
             <li>
               <Link 
@@ -169,19 +168,26 @@ export default function Navbar() {
               </Link>
             </li>
 
-            {/* Mobile Phone */}
+            {/* Tap to call */}
+            {SITE.phones.map((p) => (
+              <li key={p.e164} className="pt-2">
+                <a href={`tel:${p.e164}`} className="flex items-center justify-center gap-2 w-full border-2 border-[#1D70B7] text-[#1D70B7] px-4 py-2.5 rounded-xl font-bold text-lg">
+                  <Phone className="w-5 h-5" /> Call {p.display}
+                </a>
+              </li>
+            ))}
+
+            {/* WhatsApp */}
             <li className="pt-2 border-t border-gray-200">
               <div className="flex items-center gap-3 px-4 py-3">
-                <div className="bg-[#1D70B7] p-2 rounded-lg text-white flex-shrink-0">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                  </svg>
+                <div className="bg-green-700 p-2 rounded-lg text-white flex-shrink-0">
+                  <MessageCircle className="h-5 w-5" />
                 </div>
                <a 
     href="https://wa.me/919530609262?text=Hi!%20I%20want%20to%20know%20more%20about%20your%20services." 
     target="_blank" 
     rel="noopener noreferrer"
-    className="text-xl font-bold text-[#25D366] flex items-center gap-2"
+    className="text-xl font-bold text-green-700 flex items-center gap-2"
   >
     Chat on WhatsApp
   </a>

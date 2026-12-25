@@ -16,7 +16,7 @@ export const homeIntro = {
 export const homeFaqs: Faq[] = [
   { q: "Which Himachal tour packages do you offer?", a: "Shimla Manali combinations by cab or Volvo, Shimla Kullu Manali tours, Kasol add-ons, honeymoon packages and Himachal tours that end in Amritsar. See the full list on our Himachal tour packages page." },
   { q: "What is included in a Dream India Travel package?", a: "Hotel stay with daily breakfast and dinner, meet and greet on arrival, pick-up and drop, sightseeing by private cab, driver allowance, fuel, parking, toll, state taxes and GST. Each package page lists its own inclusions and exclusions." },
-  { q: "How do I book a Himachal tour with you?", a: "Call 9530609262 or 8360609668, message us on WhatsApp, or send an enquiry from the contact page. We confirm the itinerary and price with you before you book." },
+  { q: "How do I book a Himachal tour with you?", a: "Call 95306 09262 or 83606 09668, message us on WhatsApp, or send an enquiry from the contact page. We confirm the itinerary and price with you before you book." },
   { q: "Can the itinerary be customised?", a: "Yes. Hotels, number of days, cab type and destinations can all be changed. Call or WhatsApp us for a custom quote." },
   { q: "What is the best time to visit Himachal Pradesh?", a: "March to June suits sightseeing and pleasant weather. December to February is best for snow in Manali, Kufri and Solang." },
 ];
@@ -36,7 +36,7 @@ export const hubFaqs: Faq[] = [
   { q: "Can I customise a package?", a: "Yes. Hotels, number of days, cab type and destinations can all be changed. Call or WhatsApp us for a custom quote." },
   { q: "Are Rohtang Pass permits included?", a: "Rohtang permits and local Solang/Rohtang taxis are paid directly and are not part of the package price. Rohtang also depends on weather and road status." },
   { q: "Which Himachal package is best for a first-time visit?", a: "A 6 or 7 day Shimla Manali or Shimla Kullu Manali package covers the main sights without too much driving. If time is short, the Volvo-based packages avoid the long drive from Delhi." },
-  { q: "How do I book a Himachal tour package?", a: "Call 9530609262 or 8360609668, or message us on WhatsApp with your dates and group size. We confirm the itinerary and price before you book." },
+  { q: "How do I book a Himachal tour package?", a: "Call 95306 09262 or 83606 09668, or message us on WhatsApp with your dates and group size. We confirm the itinerary and price before you book." },
 ];
 
 // Short unique intro per package (new data-driven pages), keyed by slug.
@@ -57,38 +57,38 @@ export const classicIntro: Record<string, { heading: string; text: string; more:
   "/tours-package/shimla/": {
     heading: "About this Shimla Manali Chandigarh honeymoon package",
     text: "A seven-day honeymoon route from Delhi through Shimla and Manali that ends in Chandigarh. You spend your first days in Shimla and Kufri, drive through the Kullu Valley to Manali, have a full day at Solang Valley for paragliding and zorbing, and finish with Chandigarh's Rock Garden and Sukhna Lake. The package adds a candlelight dinner in Manali, flower bed decoration, a honeymoon cake and a private sedan cab.",
-    more: "Rates are quoted on request and depend on the season, hotel category and group size. March to June suits sightseeing, while December to February is best for snow at Kufri and Solang. Tell us your dates on WhatsApp or call 9530609262 and we will confirm availability and the final price before you book.",
+    more: "Rates are quoted on request and depend on the season, hotel category and group size. March to June suits sightseeing, while December to February is best for snow at Kufri and Solang. Tell us your dates on WhatsApp or call 95306 09262 and we will confirm availability and the final price before you book.",
   },
   "/tours-package/shimla-volvo-package/": {
     heading: "About this Shimla Volvo tour",
     text: "A four-day Shimla tour that starts with an overnight Volvo from Delhi, which means you wake up in the hills instead of spending a day on the road. You get time on Mall Road and the Ridge, a full day for Kufri and Green Valley, and a hotel stay in Shimla before the return journey. It is the shortest Shimla package we run, suitable for a long weekend.",
-    more: "Prices start from ₹5,999 and depend on the season and the hotel you choose. The Volvo seat, hotel stay and local sightseeing are planned together, so you only need to tell us your dates and group size. Call 9530609262 or send a WhatsApp message and we will confirm the details before you book.",
+    more: "Prices start from ₹5,999 and depend on the season and the hotel you choose. The Volvo seat, hotel stay and local sightseeing are planned together, so you only need to tell us your dates and group size. Call 95306 09262 or send a WhatsApp message and we will confirm the details before you book.",
   },
   "/tours-package/shimla-cab/": {
     heading: "About this Shimla Kullu Manali tour by cab",
     text: "A six-day Shimla Kullu Manali tour that begins and ends in Chandigarh. By private cab you see Shimla and Kufri, drive to Manali through the Kullu Valley, and spend a day each on Manali's local sights and Solang Valley. Travelling by private cab lets you move at your own pace.",
-    more: "Because this route runs by private cab, it is easy to change: add a night in Manali, swap hotels or start from Delhi instead of Chandigarh. Rates depend on the season and group size, so call 9530609262 or message us on WhatsApp with your dates for a quote. March to June suits sightseeing and December to February is best for snow.",
+    more: "Because this route runs by private cab, it is easy to change: add a night in Manali, swap hotels or start from Delhi instead of Chandigarh. Rates depend on the season and group size, so call 95306 09262 or message us on WhatsApp with your dates for a quote. March to June suits sightseeing and December to February is best for snow.",
   },
   "/tours-package/kullu-manali-tour/": {
     heading: "About this Dharamshala Dalhousie tour",
     text: "A five-day tour of the Dhauladhar foothills starting at Pathankot. You visit Dharamshala and McLeodganj, then Dalhousie and Khajjiar, often called the Mini Switzerland of India, and finish with Chamba before departure. It works well as a quieter alternative to Shimla and Manali, or as an add-on for travellers heading to Amritsar. Note that the page address still says kullu-manali-tour for historical reasons.",
-    more: "The price is on request because it depends on the season, hotel and number of travellers. March to June gives pleasant weather for Khajjiar and Dharamshala. Call 9530609262 or WhatsApp us with your dates and group size and we will send a quote and confirm the itinerary before you book.",
+    more: "The price is on request because it depends on the season, hotel and number of travellers. March to June gives pleasant weather for Khajjiar and Dharamshala. Call 95306 09262 or WhatsApp us with your dates and group size and we will send a quote and confirm the itinerary before you book.",
   },
   "/tours-package/best-of-manali-volvo-package/": {
     heading: "About this Manali Volvo package",
     text: "A five-day Manali tour built around the overnight Volvo from Delhi. You arrive in Manali in the morning, spend a day on local sightseeing, and take a Solang Valley excursion before heading home. It is a simple way to see Manali without arranging your own transport.",
-    more: "Prices start from ₹8,999 and depend on the season and hotel. Rohtang Pass is optional and depends on weather and permits. March to June suits sightseeing and December to February is best for snow. Call 9530609262 or WhatsApp us with your dates to confirm availability.",
+    more: "Prices start from ₹8,999 and depend on the season and hotel. Rohtang Pass is optional and depends on weather and permits. March to June suits sightseeing and December to February is best for snow. Call 95306 09262 or WhatsApp us with your dates to confirm availability.",
   },
   "/tours-package/himachal-tour-with-amritsar/": {
     heading: "About this 6-day Himachal tour with Amritsar",
     text: "A six-day route that starts in Amritsar, goes up to Dalhousie and Khajjiar, then Dharamshala, and ends in Manali. If you want a longer itinerary that adds Shimla and Kasol and finishes at the Golden Temple, see our 10-day Himachal tour with Amritsar.",
-    more: "This is the shorter route: six days from Amritsar into the hills. Rates depend on the season and group size, so call 9530609262 or message us on WhatsApp with your dates for a quote. Hotels, number of days and cab type can be changed if you want to add Shimla or end the trip at a different city.",
+    more: "This is the shorter route: six days from Amritsar into the hills. Rates depend on the season and group size, so call 95306 09262 or message us on WhatsApp with your dates for a quote. Hotels, number of days and cab type can be changed if you want to add Shimla or end the trip at a different city.",
   },
 };
 
 export const classicFaqs = (topic: string): Faq[] => [
   { q: `Can the ${topic} be customised?`, a: "Yes. Hotels, number of days, cab type and destinations can all be changed. Call or WhatsApp us for a custom quote." },
-  { q: `How do I book the ${topic}?`, a: "Call 9530609262 or 8360609668, or message us on WhatsApp with your dates and group size. We confirm the itinerary and price before you book." },
+  { q: `How do I book the ${topic}?`, a: "Call 95306 09262 or 83606 09668, or message us on WhatsApp with your dates and group size. We confirm the itinerary and price before you book." },
   { q: "What is the best time to visit Himachal?", a: "March to June suits sightseeing and pleasant weather. December to February is best for snow in Manali, Kufri and Solang." },
 ];
 

@@ -59,7 +59,7 @@ export default function BudgetTrekkingBlog() {
       <section className="relative h-[85vh] w-full mt-[110px] overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            {...imgProps("trekker-valley", { width: 1600, sizes: "100vw" })} 
+            {...imgProps("trekker-valley", { width: 1600, sizes: "100vw", priority: true })} 
             className="w-full h-full object-cover" 
            
           />

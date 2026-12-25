@@ -49,15 +49,15 @@ const ContactPage = () => {
       <Navbar />
 
       {/* --- 1. HERO SECTION --- */}
-      <section className="relative h-[50vh] flex items-center bg-[#004381] overflow-hidden">
+      <section className="relative min-h-[50vh] pt-[72px] pb-24 sm:pt-[110px] flex items-center bg-[#004381] overflow-hidden">
         <img 
-          {...imgProps("mountain-lake", { width: 1600, sizes: "100vw" })} 
+          {...imgProps("mountain-lake", { width: 1600, sizes: "100vw", priority: true })} 
           className="absolute inset-0 w-full h-full object-cover opacity-40 grayscale-[30%]"
          
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#004381] to-transparent" />
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full pt-10">
-          <h1 className="text-6xl font-black text-white mb-4 uppercase tracking-tighter">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full pt-6">
+          <h1 className="text-5xl sm:text-6xl font-black text-white mb-4 uppercase tracking-tighter">
             Contact <span className="text-[#FFA524]">Us</span>
             <span className="block mt-3 text-lg md:text-2xl font-bold normal-case tracking-normal text-white/90">Dream India Travel – Himachal travel agency in Mandi</span>
           </h1>
@@ -76,7 +76,10 @@ const ContactPage = () => {
             { 
   icon: "📞", 
   label: "Enquiry Line", 
-  info: <><a href="tel:+919530609262" className="hover:text-[#FFA524] transition-colors">9530609262</a> / <a href="tel:+918360609668" className="hover:text-[#FFA524] transition-colors">8360609668</a></>, 
+  info: <>{SITE.phones.map((p) => (
+                <span key={p.e164} className="block"><a href={`tel:${p.e164}`} className="hover:text-[#FFA524] transition-colors whitespace-nowrap">{p.display}</a>{" "}</span>
+              ))}
+              <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent("Hello! I'm interested in booking a tour with Dream India Travel.")}`} target="_blank" rel="noopener noreferrer" className="md:hidden mt-2 inline-block bg-green-700 text-white text-sm font-bold px-4 py-2 rounded-lg">Chat on WhatsApp</a></>, 
   color: "border-[#FFA524]" 
 },
             { 
@@ -88,15 +91,15 @@ const ContactPage = () => {
             { 
               icon: "✉️", 
               label: "Official Email", 
-              info: <a href="mailto:info@dreamindiatravel.com" className="hover:text-[#00AEEF] transition-colors">info@dreamindiatravel.com</a>, 
+              info: <a href="mailto:info@dreamindiatravel.com" className="hover:text-[#00AEEF] transition-colors text-[15px] sm:text-lg break-words">info@dreamindiatravel.com</a>, 
               color: "border-[#00AEEF]" 
             },
           ].map((card, i) => (
-            <div key={i} className={`bg-white shadow-2xl p-8 rounded-[2rem] flex items-center space-x-6 border-b-8 ${card.color} hover:-translate-y-2 transition-all duration-300 w-full md:w-[45%] lg:w-[40%]`}>
-              <div className="text-4xl bg-slate-50 w-16 h-16 flex items-center justify-center rounded-2xl">{card.icon}</div>
-              <div>
+            <div key={i} className={`bg-white shadow-2xl p-6 sm:p-8 rounded-[2rem] flex items-center space-x-4 sm:space-x-6 border-b-8 ${card.color} hover:-translate-y-2 transition-all duration-300 w-full md:w-[45%] lg:w-[40%]`}>
+              <div className="text-4xl bg-slate-50 w-14 h-14 sm:w-16 sm:h-16 shrink-0 flex items-center justify-center rounded-2xl">{card.icon}</div>
+              <div className="min-w-0">
                 <h3 className="font-black text-slate-400 text-[10px] uppercase tracking-[0.2em] mb-1">{card.label}</h3>
-                <p className="text-slate-900 font-black text-lg tracking-tight">{card.info}</p>
+                <div className="text-slate-900 font-black text-lg tracking-tight">{card.info}</div>
               </div>
             </div>
           ))}

@@ -48,15 +48,15 @@ const BlogsPage = () => {
       <Navbar />
 
       {/* --- ENHANCED HERO SECTION --- */}
-      <section className="relative h-[70vh] flex items-center justify-center overflow-hidden bg-[#0a0a0a] mt-[90px]">
+      <section className="relative min-h-[70vh] py-16 flex items-center justify-center overflow-hidden bg-[#1f3a56] mt-[72px] sm:mt-[90px]">
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
           <img 
-            {...imgProps("himalaya-spiti", { width: 1600, sizes: "100vw" })} 
-            className="w-full h-full object-cover opacity-60 scale-105 animate-subtle-zoom" 
+            {...imgProps("himalaya-spiti", { width: 1600, sizes: "100vw", priority: true })} 
+            className="w-full h-full object-cover scale-105 animate-subtle-zoom" 
            
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-white"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/35 to-black/55"></div>
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 w-full text-center">
@@ -65,7 +65,7 @@ const BlogsPage = () => {
             <span className="text-white text-xs font-black uppercase tracking-[0.3em]">The Discovery Series</span>
           </div>
           
-          <h1 className="text-6xl md:text-9xl font-black text-white mb-6 tracking-tighter leading-[0.85] uppercase">
+          <h1 className="text-5xl sm:text-6xl md:text-9xl font-black text-white mb-6 tracking-tighter leading-[0.85] uppercase">
             Travel <br/>
             <span className="text-[#00AEEF]">Journals</span>
             <span className="block mt-4 text-lg md:text-2xl font-bold normal-case tracking-normal leading-snug text-white/90">Himachal travel blog: guides and tips</span>

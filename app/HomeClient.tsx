@@ -183,7 +183,7 @@ export default function Home() {
       <Navbar />
 
       {/* 1. HERO SECTION */}
-      <section className="relative h-screen w-full flex flex-col justify-center overflow-hidden bg-black">
+      <section className="relative min-h-[100svh] w-full flex flex-col justify-center overflow-hidden bg-black pt-[96px] pb-24 md:pt-[110px] md:pb-0">
         <div className="absolute inset-0 z-0">
           <AnimatePresence mode="wait" initial={false}>
             <motion.div
@@ -199,11 +199,11 @@ export default function Home() {
           </AnimatePresence>
           <div className="absolute inset-0 bg-black/30 backdrop-blur-[1px]"></div>
         </div>
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 text-white mt-[-10vh]">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 text-white md:mt-[-6vh]">
           <motion.div initial={{ opacity: 1, x: -30 }} animate={{ opacity: 1, x: 0 }}>
             <motion.p initial={{ letterSpacing: "0.1em", opacity: 0 }} animate={{ letterSpacing: "0.3em", opacity: 1 }} className="text-[#E0A84A] font-bold text-sm mb-6 uppercase">
             </motion.p>
-            <h1 className="text-6xl md:text-8xl font-black leading-[1] mb-8 uppercase tracking-tighter">
+            <h1 className="text-5xl sm:text-6xl md:text-8xl font-black leading-[1] mb-8 uppercase tracking-tighter">
               DREAM <br />
               <span className="text-[#E0A84A]">INDIA</span> <span className="text-white/80 font-light">TRAVEL</span>
               <span className="block mt-4 text-xl md:text-3xl font-bold normal-case tracking-normal leading-snug text-white">Himachal tour packages: Shimla, Manali, Kasol &amp; Amritsar</span>

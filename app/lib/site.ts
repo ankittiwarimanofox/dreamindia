@@ -4,8 +4,8 @@ export const SITE = {
   legalNameShort: "Dream India Tour & Travel",
   locale: "en_IN",
   phones: [
-    { display: "9530609262", e164: "+919530609262" },
-    { display: "8360609668", e164: "+918360609668" },
+    { display: "95306 09262", e164: "+919530609262" },
+    { display: "83606 09668", e164: "+918360609668" },
   ],
   whatsapp: "919530609262",
   email: "info@dreamindiatravel.com",
@@ -26,7 +26,7 @@ export const SITE = {
   // Google Analytics 4 measurement ID (already live on the site)
   gaId: "G-9X88LXL5SG",
   // Date of the last real content change, used in sitemap.xml <lastmod>
-  lastmod: "2026-11-04",
+  lastmod: "2026-12-25",
 } as const;
 
 /** Absolute URL for a site path. Every path ends with "/" (site uses trailingSlash). */

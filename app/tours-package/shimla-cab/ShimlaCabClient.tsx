@@ -6,7 +6,6 @@ import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
 import Link from 'next/link';
 import { imgProps, type ImageKey } from "@/app/lib/images";
-import { trackPhone } from "@/app/lib/analytics";
 import SeoIntro from "@/app/components/SeoIntro";
 import RelatedPackages from "@/app/components/RelatedPackages";
 import FaqSection from "@/app/components/FaqSection";
@@ -46,12 +45,6 @@ export default function ShimlaKulluManaliByCab() {
       details: "After breakfast, drive back to Chandigarh for your onward journey. Tour ends with sweet memories."
     }
   ];
-
-  // Logic to handle phone calls
-  const handleCall = () => {
-    trackPhone("Call Us");
-    window.location.href = "tel:9530609262";
-  };
 
   // Data for sidebar package navigation
   const popularPackages = [
@@ -152,18 +145,18 @@ export default function ShimlaKulluManaliByCab() {
             <h3 className="text-2xl font-bold text-[#B35F00] mb-8">Book Your Trip</h3>
             
             <div className="space-y-6">
-              <button 
-                onClick={handleCall}
+              <a 
+                href="tel:+919530609262"
                 className="w-full bg-[#B35F00] hover:bg-[#8A5C0E] text-white py-4 rounded-xl font-bold text-xl flex items-center justify-center gap-3 transition-all shadow-lg active:scale-95"
               >
                 <Phone className="w-6 h-6 fill-white" /> Call Us
-              </button>
-              <p 
-                className="text-center text-2xl font-extrabold text-gray-700 tracking-tight cursor-pointer hover:text-[#1D70B7] transition-colors"
-                onClick={handleCall}
+              </a>
+              <a 
+                href="tel:+919530609262" 
+                className="block text-center text-2xl font-extrabold text-gray-700 tracking-tight cursor-pointer hover:text-[#1D70B7] transition-colors"
               >
-                9530609262
-              </p>
+                95306 09262
+              </a>
             </div>
 
             <div className="mt-12 pt-8 border-t border-gray-200">

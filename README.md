@@ -46,7 +46,19 @@ After they appear in GA4 (Admin -> Data display -> Events, usually within a day)
 
 1. **www vs non-www**: Project -> Settings -> Domains. Keep `www.dreamindiatravel.com` as the primary domain and set `dreamindiatravel.com` to "Redirect to www.dreamindiatravel.com" (308/301). `vercel.json` also carries a redirect for the bare domain as a safety net. Canonical tags, the sitemap and schema all use `https://www.dreamindiatravel.com`.
 2. **Trailing slashes**: `vercel.json` sets `trailingSlash: true`, matching the site's URLs, so `/about` goes to `/about/` in one hop and the sitemap lists the final URLs.
-3. **Redirects** in `vercel.json`: `/Contact/` and `/contact/` -> `/contact-us/`, `/destinations/himachal/` -> `/tours-package/`.
+3. **Redirects** in `vercel.json` (301/308): old contact, `/privacy-policy/`, `/terms-conditions/`, `/about-us/`, `/package/manali-retreat/`, `/tours-package/himachal/complete-himachal-tour-package/`, package URLs without `/himachal/`, and `/blogs/artical1/`-style blog URLs. Old WordPress `/?p=1` links are handled in `app/page.tsx` (see the comment there for why).
+   * **Old `detail.php?ID=...` links** return 404 unless mapped. If the package still exists, add one rule per ID to `redirects` in `vercel.json`:
+
+     ```json
+     {
+       "source": "/detail.php",
+       "has": [{ "type": "query", "key": "ID", "value": "40" }],
+       "destination": "/tours-package/himachal/manali-retreat-package/",
+       "statusCode": 301
+     }
+     ```
+
+     Do not send every ID to the home page or the package list: Google treats that as a "soft 404".
 4. After deploying: open Google Search Console -> Sitemaps -> submit `https://www.dreamindiatravel.com/sitemap.xml`, and use URL Inspection -> Request indexing for `/`, `/tours-package/` and `/contact-us/`.
 5. Optional clean-up: the old `dream.zip` backup that was in the project folder is not included here; delete it from the repository if it is still there.
 

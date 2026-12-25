@@ -112,8 +112,8 @@ export default function ToursPackagePage() {
             ))}
           </div>
           <div className="text-center mt-10">
-            <a href="tel:9530609262" className="inline-flex items-center gap-2 bg-[#B35F00] hover:bg-[#8A5C0E] text-white px-8 py-4 rounded-xl font-bold text-lg">
-              <Phone className="w-5 h-5" /> Call 9530609262 for a custom quote
+            <a href="tel:+919530609262" className="inline-flex items-center gap-2 bg-[#B35F00] hover:bg-[#8A5C0E] text-white px-8 py-4 rounded-xl font-bold text-lg">
+              <Phone className="w-5 h-5" /> Call 95306 09262 for a custom quote
             </a>
           </div>
         </div>

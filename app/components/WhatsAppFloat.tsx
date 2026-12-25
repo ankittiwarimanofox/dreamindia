@@ -1,9 +1,13 @@
 "use client";
 
 import React from 'react';
+import { usePathname } from 'next/navigation';
 import { MessageCircle } from 'lucide-react';
 
 const WhatsAppFloat = () => {
+  // On phones the contact page has its own WhatsApp button, so the floating one
+  // is hidden there: it used to sit on top of the email address and form.
+  const onContactPage = usePathname()?.startsWith('/contact-us');
   // Professional pre-typed message for Dream India Travel leads
   const phoneNumber = "919530609262";
   const message = encodeURIComponent("Hello! I'm interested in booking a tour with Dream India Travel.");
@@ -14,7 +18,7 @@ const WhatsAppFloat = () => {
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] text-white rounded-full shadow-lg hover:scale-110 transition-transform duration-300 group"
+      className={`fixed bottom-6 right-6 z-40 ${onContactPage ? "hidden md:flex" : "flex"} items-center justify-center w-14 h-14 bg-[#25D366] text-white rounded-full shadow-lg hover:scale-110 transition-transform duration-300 group`}
       aria-label="Chat on WhatsApp"
     >
       {/* Tooltip that appears on hover */}

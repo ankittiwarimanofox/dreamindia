@@ -63,7 +63,7 @@ export default function TravelTipsBlogPage() {
       <section className="relative h-[85vh] w-full mt-[110px] overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            {...imgProps("travel-flatlay", { width: 1600, sizes: "100vw" })} 
+            {...imgProps("travel-flatlay", { width: 1600, sizes: "100vw", priority: true })} 
             className="w-full h-full object-cover" 
            
           />

@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { SITE } from "@/app/lib/site";
 import { 
   Phone, 
   Mail, 
@@ -80,12 +81,13 @@ const EnhancedFooter = () => {
               </div>
               <div>
                 <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">Call Us</p>
-                <a href="tel:+919530609262" className="text-white font-bold text-lg hover:text-[#FA9B21] transition-colors block">
-                  9530609262
-                </a>
-                <a href="tel:+918360609668" className="text-white font-bold text-lg hover:text-[#FA9B21] transition-colors block">
-                  8360609668
-                </a>
+                <ul>
+                  {SITE.phones.map((p) => (
+                    <li key={p.e164}>
+                      <a href={`tel:${p.e164}`} className="text-white font-bold text-lg hover:text-[#FA9B21] transition-colors whitespace-nowrap">{p.display}</a>{" "}
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
 

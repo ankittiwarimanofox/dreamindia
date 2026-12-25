@@ -68,7 +68,7 @@ export default function LuxuryResortBlog() {
       <section className="relative h-[90vh] w-full mt-[110px] overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            {...imgProps("resort-evening", { width: 1600, sizes: "100vw" })} 
+            {...imgProps("resort-evening", { width: 1600, sizes: "100vw", priority: true })} 
             className="w-full h-full object-cover scale-105 animate-slow-zoom" 
            
           />

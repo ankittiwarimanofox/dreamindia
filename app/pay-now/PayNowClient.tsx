@@ -164,7 +164,7 @@ const PayNowPage = () => {
                   <Landmark className="text-[#00AEEF]" />
                   <div>
                     <p className="text-[10px] text-gray-500 uppercase font-black">Direct Support</p>
-                    <p className="text-lg font-bold tracking-tight">+91 9530609262</p>
+                    <p className="text-lg font-bold tracking-tight">+91 95306 09262</p>
                   </div>
                 </div>
               </div>

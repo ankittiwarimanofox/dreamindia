@@ -104,7 +104,7 @@ export default async function PackageDetail({ params }: { params: Promise<{ slug
 
           <p className="text-gray-600 text-lg leading-relaxed mb-4">{packageIntro[p.slug]}</p>
           <p className="text-gray-600 text-lg leading-relaxed mb-10">
-            This {p.nights}-night / {p.days}-day package starts from {formatINR(p.price)} {p.priceUnit} on double sharing (minimum {p.minPax} travellers) and covers {p.destinations.join(", ")}. The price includes hotel stay with daily breakfast and dinner, pick-up and drop, private-cab sightseeing, tolls and taxes, which makes it easy to compare with other quotes. Entry tickets, adventure activities, lunch and permits are paid separately. March to June suits sightseeing and December to February is best for snow. Call 9530609262 or message us on WhatsApp with your dates and we will confirm availability and the final price. Want something different? See <Link href="/tours-package/" className="text-[#1D70B7] underline underline-offset-4">all Himachal tour packages</Link> or <Link href="/contact-us/" className="text-[#1D70B7] underline underline-offset-4">ask for a custom quote</Link>.
+            This {p.nights}-night / {p.days}-day package starts from {formatINR(p.price)} {p.priceUnit} on double sharing (minimum {p.minPax} travellers) and covers {p.destinations.join(", ")}. The price includes hotel stay with daily breakfast and dinner, pick-up and drop, private-cab sightseeing, tolls and taxes, which makes it easy to compare with other quotes. Entry tickets, adventure activities, lunch and permits are paid separately. March to June suits sightseeing and December to February is best for snow. Call 95306 09262 or message us on WhatsApp with your dates and we will confirm availability and the final price. Want something different? See <Link href="/tours-package/" className="text-[#1D70B7] underline underline-offset-4">all Himachal tour packages</Link> or <Link href="/contact-us/" className="text-[#1D70B7] underline underline-offset-4">ask for a custom quote</Link>.
           </p>
 
           <h2 className="text-3xl font-black text-gray-800 mb-8 uppercase">Day-wise Itinerary</h2>
@@ -140,7 +140,7 @@ export default async function PackageDetail({ params }: { params: Promise<{ slug
             <p className="text-4xl font-black text-[#1D70B7]">{formatINR(p.price)}*</p>
             <p className="text-sm font-bold text-gray-500 mb-8">{p.priceUnit} • double sharing</p>
             <div className="space-y-3">
-              <a href="tel:9530609262" className="w-full bg-[#B35F00] hover:bg-[#8A5C0E] text-white py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-3"><Phone className="w-5 h-5" /> Call 9530609262</a>
+              <a href="tel:+919530609262" className="w-full bg-[#B35F00] hover:bg-[#8A5C0E] text-white py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-3"><Phone className="w-5 h-5" /> Call 95306 09262</a>
               <a href={wa} target="_blank" rel="noopener noreferrer" className="w-full bg-green-700 hover:bg-green-800 text-white py-4 rounded-xl font-bold text-lg flex items-center justify-center">WhatsApp Enquiry</a>
               <Link href="/contact-us/" className="w-full border-2 border-[#1D70B7] text-[#1D70B7] py-3 rounded-xl font-bold flex items-center justify-center">Send Enquiry</Link>
             </div>

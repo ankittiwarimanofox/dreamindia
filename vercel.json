@@ -41,6 +41,46 @@
       "source": "/destinations/himachal/",
       "destination": "/tours-package/",
       "permanent": true
+    },
+    {
+      "source": "/privacy-policy(/?)",
+      "destination": "/privacypolicy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-conditions(/?)",
+      "destination": "/terms/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us(/?)",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/package/manali-retreat(/?)",
+      "destination": "/tours-package/himachal/manali-retreat-package/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tours-package/himachal/complete-himachal-tour-package(/?)",
+      "destination": "/tours-package/himachal/shimla-manali-dharamshala-dalhousie-tour/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tours-package/himachal(/?)",
+      "destination": "/tours-package/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tours-package/:slug(manali-retreat-package|shimla-manali-by-volvo|best-shimla-manali-combo|shimla-kullu-manali-tour|shimla-manali-kasol-tour|shimla-manali-honeymoon|himachal-honeymoon-tour|shimla-manali-dharamshala-dalhousie-tour|himachal-tour-with-amritsar-10-days)/",
+      "destination": "/tours-package/himachal/:slug/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/artical:n([1-5])/",
+      "destination": "/articals/blog:n/",
+      "statusCode": 301
     }
   ],
   "headers": [

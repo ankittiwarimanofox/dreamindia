@@ -49,7 +49,7 @@ export default function HimachalBlogPage() {
       <section className="relative h-[85vh] w-full mt-[110px] overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            {...imgProps("solang-valley", { width: 1600, sizes: "100vw" })} 
+            {...imgProps("solang-valley", { width: 1600, sizes: "100vw", priority: true })} 
             className="w-full h-full object-cover" 
            
           />
