@@ -26,7 +26,7 @@ export const SITE = {
   // Google Analytics 4 measurement ID (already live on the site)
   gaId: "G-9X88LXL5SG",
   // Date of the last real content change, used in sitemap.xml <lastmod>
-  lastmod: "2026-12-25",
+  lastmod: "2026-12-26",
 } as const;
 
 /** Absolute URL for a site path. Every path ends with "/" (site uses trailingSlash). */

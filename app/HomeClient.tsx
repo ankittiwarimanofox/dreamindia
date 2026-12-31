@@ -13,6 +13,7 @@ import Footer from "@/app/components/Footer";
 import { himachalPackages, formatINR } from "@/app/data/himachalPackages";
 import { imgProps, type ImageKey } from "@/app/lib/images";
 import SeoIntro from "@/app/components/SeoIntro";
+import InternationalDestinations from "@/app/components/InternationalDestinations";
 import FaqSection from "@/app/components/FaqSection";
 import { homeIntro, homeFaqs } from "@/app/data/seoCopy";
 import { trackLead } from "@/app/lib/analytics";
@@ -313,6 +314,9 @@ export default function Home() {
           </AnimatePresence>
         </div>
       </section>
+
+      {/* 4b. INTERNATIONAL DESTINATIONS */}
+      <InternationalDestinations />
 
       {/* 5. TOURS SECTION */}
       <section className="py-24 bg-gray-50 overflow-hidden relative group/section">
